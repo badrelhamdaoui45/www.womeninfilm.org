@@ -9,4 +9,4 @@ package-lock.json
 firebase.json
 .firebaserc
 vercel.json
-wrangler.jsonc
+.wranglerignore
