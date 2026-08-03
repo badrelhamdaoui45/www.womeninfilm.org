@@ -1,0 +1,12 @@
+node_modules/
+.firebase/
+.git/
+.gitignore
+scraper.js
+server.js
+package.json
+package-lock.json
+firebase.json
+.firebaserc
+vercel.json
+wrangler.jsonc
