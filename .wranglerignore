@@ -1,7 +1,14 @@
+node_modules
 node_modules/
-.firebase/
+.git
 .git/
+**/.git
+**/.git/**
+.firebase
+.firebase/
 .gitignore
+.gitattributes
+.wranglerignore
 scraper.js
 server.js
 package.json
@@ -9,4 +16,3 @@ package-lock.json
 firebase.json
 .firebaserc
 vercel.json
-.wranglerignore
