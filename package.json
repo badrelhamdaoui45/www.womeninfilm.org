@@ -5,7 +5,9 @@
   "main": "index.js",
   "scripts": {
     "start": "node scraper.js",
-    "dev": "node server.js"
+    "dev": "node server.js",
+    "serve": "firebase serve --only hosting",
+    "deploy": "firebase deploy --only hosting"
   },
   "keywords": [],
   "author": "",

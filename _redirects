@@ -1,0 +1,33 @@
+# Cloudflare Pages - Clean URL redirects
+# Redirect .html extensions to clean URLs
+/index.html / 301
+/about/index.html /about 301
+/advocacy/index.html /advocacy 301
+/cannes/index.html /cannes 301
+/career-programs/index.html /career-programs 301
+/careers/index.html /careers 301
+/change/index.html /change 301
+/contact/index.html /contact 301
+/events/index.html /events 301
+/fellows/index.html /fellows 301
+/fellowships/index.html /fellowships 301
+/fyc/index.html /fyc 301
+/homefund/index.html /homefund 301
+/honors/index.html /honors 301
+/international/index.html /international 301
+/join-us/index.html /join-us 301
+/major-donor/index.html /major-donor 301
+/membership/index.html /membership 301
+/newsletter-signup/index.html /newsletter-signup 301
+/partnership-inquiries/index.html /partnership-inquiries 301
+/programs/index.html /programs 301
+/sponsor/index.html /sponsor 301
+/sundance/index.html /sundance 301
+/tiff/index.html /tiff 301
+/uncategorized/index.html /uncategorized 301
+/updates/index.html /updates 301
+/wif/index.html /wif 301
+/women-in-entertainment/index.html /women-in-entertainment 301
+
+# Catch-all 404
+/* /index.html 200
